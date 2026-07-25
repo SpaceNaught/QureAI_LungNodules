@@ -1,0 +1,33 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# ---- PyInstaller build artifacts ----
+build/
+dist/
+*.spec.bak
+
+# ---- Visual Studio / IDE ----
+.vs/
+*.user
+*.suo
+
+# ---- Claude local settings ----
+.claude/settings.local.json
+
+# ---- Large / generated assets (not tracked in this code-only repo) ----
+QureAI_Images/
+data/
+RSNA_Presentation/
+*.pptx
+
+# ---- Logs & misc ----
+*.log
+nul
